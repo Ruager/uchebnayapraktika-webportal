@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.env
+*.sqlite3
+output/
+
+# Local draft and reference DOCX still contain an unmodified sample front matter.
+/report/*.docx
+/report/*.pdf
+/tmp/
